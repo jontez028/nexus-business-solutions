@@ -3,132 +3,97 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nexus Business Solutions - consulting, IT, marketing and financial services for growing businesses.">
-  <title>Home | Nexus Business Solutions</title>
+  <meta name="description" content="Websites, servers and databases, POS systems, and practical IT solutions for small businesses from Nexus Business Solutions.">
+  <meta property="og:title" content="Nexus Business Solutions | Practical IT for Small Businesses">
+  <meta property="og:description" content="Websites, servers and databases, POS systems, and practical IT solutions for small businesses.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta name="theme-color" content="#0b2545">
+  <title>Nexus Business Solutions | Websites, Servers &amp; POS</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
   <header class="site-header">
     <div class="container nav-wrap">
-      <a href="index.html" class="logo">Nexus<span>.</span> Business Solutions</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
-      </ul>
+      <a href="index.html" class="logo" aria-label="Nexus Business Solutions home">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8"/><path d="M9 22V10h3l8 9v-9h3v12h-3l-8-9v9z"/><circle cx="25" cy="24" r="2"/></svg>
+        <span class="logo-name">Nexus<span class="logo-dot">.</span> Business Solutions</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav aria-label="Main navigation"><ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy</a></li>
+      </ul></nav>
     </div>
   </header>
-
   <main>
     <section class="hero">
-      <div class="container">
-        <h1>Smart Solutions for Growing Businesses</h1>
-        <p>Nexus Business Solutions connects strategy, technology and people to help your company work better and grow faster.</p>
-        <a href="services.html" class="btn">Explore Our Services</a>
-        <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Practical technology for small businesses</p>
+          <h1>Technology that helps your business work better.</h1>
+          <p>We build business websites, set up servers and databases, configure POS systems, and provide other useful IT solutions for small businesses.</p>
+          <div class="hero-actions"><a href="services.html" class="btn">Our Services</a><a href="https://wa.me/254745384430" class="btn btn-outline"><svg class="button-icon" aria-hidden="true"><use href="icons.svg#chat"></use></svg>Chat on WhatsApp</a></div>
+        </div>
+        <div class="hero-art-wrap">
+          <svg class="hero-art" viewBox="0 0 520 360" role="img" aria-labelledby="heroArtTitle heroArtDesc">
+            <title id="heroArtTitle">Connected business technology</title>
+            <desc id="heroArtDesc">A browser window, server stack and point-of-sale terminal connected as one system.</desc>
+            <path class="art-connection" d="M151 128h78m78 0h62M190 252h82m76 0h34"/>
+            <circle class="art-node" cx="230" cy="128" r="5"/><circle class="art-node" cx="307" cy="128" r="5"/><circle class="art-node" cx="272" cy="252" r="5"/>
+            <rect class="art-window" x="30" y="65" width="150" height="126" rx="14"/><path class="art-line" d="M30 98h150"/><circle class="art-dot" cx="51" cy="82" r="4"/><circle class="art-dot" cx="66" cy="82" r="4"/><circle class="art-dot" cx="81" cy="82" r="4"/><rect class="art-tile" x="52" y="117" width="44" height="52" rx="6"/><path class="art-line" d="M109 122h48m-48 18h38m-38 18h44"/>
+            <rect class="art-window" x="224" y="60" width="130" height="142" rx="14"/><rect class="art-tile" x="242" y="82" width="94" height="31" rx="6"/><rect class="art-tile" x="242" y="122" width="94" height="31" rx="6"/><rect class="art-tile" x="242" y="162" width="94" height="23" rx="6"/><circle class="art-dot" cx="256" cy="97" r="4"/><circle class="art-dot" cx="256" cy="137" r="4"/><circle class="art-dot" cx="256" cy="173" r="3"/><path class="art-line" d="M270 97h50m-50 40h50m-50 36h50"/>
+            <rect class="art-window" x="356" y="84" width="132" height="128" rx="15"/><rect class="art-screen" x="375" y="101" width="94" height="59" rx="7"/><path class="art-line" d="M390 119h63m-63 17h42"/><path class="art-base" d="M380 179h84l-8 17h-68z"/><circle class="art-dot" cx="442" cy="188" r="3"/>
+            <rect class="art-panel" x="133" y="221" width="255" height="91" rx="18"/><circle class="art-dot" cx="163" cy="252" r="8"/><path class="art-line" d="M184 245h173m-173 17h121m-121 17h145"/><path class="art-line art-line-soft" d="M163 278h.01"/>
+          </svg>
+        </div>
       </div>
     </section>
-
+    <section class="truth-strip" aria-label="What to expect">
+      <div class="container truth-grid"><p><strong>12</strong><span>focused IT services</span></p><p><strong>Free</strong><span>first consultation</span></p><p><strong>24 hours</strong><span>target response time</span></p></div>
+    </section>
+    <section id="flagship-overview">
+      <div class="container">
+        <div class="section-title"><p class="eyebrow">Flagship services</p><h2>Start with the essentials</h2><p>Practical digital foundations built around the needs of your business.</p></div>
+        <div class="grid flagship-grid" id="homeFlagshipServices"></div>
+      </div>
+    </section>
+    <section class="bg-light patterned-section">
+      <svg class="section-pattern" viewBox="0 0 120 120" aria-hidden="true"><defs><pattern id="dot-field" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="currentColor"/></pattern></defs><rect width="120" height="120" fill="url(#dot-field)"/></svg>
+      <div class="container">
+        <div class="section-title"><p class="eyebrow">More ways we can help</p><h2>Additional IT services</h2><p>Choose focused support, or ask about a solution that brings several areas together.</p></div>
+        <div class="additional-grid" id="homeAdditionalServices"></div>
+        <p class="section-action"><a href="services.html" class="text-link">Explore all services <span aria-hidden="true">&rarr;</span></a></p>
+      </div>
+    </section>
     <section>
       <div class="container">
-        <div class="section-title">
-          <h2>Who We Are</h2>
-          <p>A full-service consultancy built to give small and medium enterprises the expertise of a large firm.</p>
-        </div>
-        <div class="grid grid-2">
-          <div>
-            <p>Founded in 2012, Nexus Business Solutions has helped hundreds of organisations plan smarter, adopt the right technology and reach new customers. Our multidisciplinary team combines business strategy, software, marketing and finance under one roof.</p>
-          </div>
-          <div>
-            <p>We believe good advice should be practical. Every engagement starts by listening to your goals, and ends with measurable results you can see in your business.</p>
-            <p><a href="about.html">Learn more about our story &rarr;</a></p>
-          </div>
+        <div class="section-title"><p class="eyebrow">A straightforward partnership</p><h2>Why work with Nexus?</h2><p>Clear expectations and a practical approach from the first conversation.</p></div>
+        <div class="grid why-grid">
+          <article class="plain-card"><span class="check-mark" aria-hidden="true"></span><h3>Direct communication</h3><p>Speak directly with the person planning and doing the work.</p></article>
+          <article class="plain-card"><span class="check-mark" aria-hidden="true"></span><h3>Clear pricing</h3><p>Discuss the scope and costs before work begins.</p></article>
+          <article class="plain-card"><span class="check-mark" aria-hidden="true"></span><h3>Free first consultation</h3><p>Talk through your needs before deciding what to do next.</p></article>
+          <article class="plain-card"><span class="check-mark" aria-hidden="true"></span><h3>Practical solutions</h3><p>Focus on technology that fits how a small business operates.</p></article>
+          <article class="plain-card"><span class="check-mark" aria-hidden="true"></span><h3>After-delivery support</h3><p>Get help understanding and maintaining the solution after handover.</p></article>
         </div>
       </div>
     </section>
-
-    <section class="bg-light">
-      <div class="container">
-        <div class="section-title">
-          <h2>What We Offer</h2>
-          <p>Four core service areas designed around the needs of modern businesses.</p>
-        </div>
-        <div class="grid grid-3">
-          <article class="card">
-            <div class="icon">📈</div>
-            <h3>Business Consulting</h3>
-            <p>Strategy, market analysis and operational improvement tailored to your goals.</p>
-          </article>
-          <article class="card">
-            <div class="icon">💻</div>
-            <h3>IT Solutions</h3>
-            <p>Custom software, web development, cloud migration and technical support.</p>
-          </article>
-          <article class="card">
-            <div class="icon">📣</div>
-            <h3>Digital Marketing</h3>
-            <p>Branding, social media and search campaigns that bring in real customers.</p>
-          </article>
-          <article class="card">
-            <div class="icon">💰</div>
-            <h3>Financial Advisory</h3>
-            <p>Budgeting, bookkeeping and financial planning to keep your business healthy.</p>
-          </article>
-        </div>
-        <p style="text-align:center; margin-top:30px;"><a href="services.html" class="btn">View All Services</a></p>
-      </div>
-    </section>
-
-    <section class="stats">
-      <div class="container">
-        <div class="grid">
-          <div><div class="stat-number" data-target="500" data-suffix="+">0</div><p>Clients served</p></div>
-          <div><div class="stat-number" data-target="14" data-suffix="">0</div><p>Years of experience</p></div>
-          <div><div class="stat-number" data-target="35" data-suffix="">0</div><p>Expert consultants</p></div>
-          <div><div class="stat-number" data-target="98" data-suffix="%">0</div><p>Client satisfaction</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container" style="text-align:center;">
-        <div class="section-title">
-          <h2>Ready to Grow With Nexus?</h2>
-          <p>Book a free 30-minute consultation and let's discuss your next step.</p>
-        </div>
-        <a href="contact.html" class="btn">Contact Us Today</a>
-      </div>
+    <section class="closing-cta">
+      <div class="container closing-cta-inner"><div><p class="eyebrow">Let's talk</p><h2>Have an idea or a problem to solve?</h2><p>Share what your business needs, and we can discuss a practical next step.</p></div><a href="contact.html" class="btn">Get in touch</a></div>
     </section>
   </main>
-
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div>
-          <h4>Nexus Business Solutions</h4>
-          <p>Smart solutions for growing businesses.</p>
-        </div>
-        <div>
-          <h4>Quick Links</h4>
-          <a href="index.html">Home</a>
-          <a href="about.html">About Us</a>
-          <a href="services.html">Services</a>
-          <a href="contact.html">Contact Us</a>
-        </div>
-        <div>
-          <h4>Contact</h4>
-          <p>info@nexusbusiness.example</p>
-          <p>+254 700 000 000</p>
-        </div>
+        <div><h2 class="footer-brand">Nexus Business Solutions</h2><p>Practical technology for small businesses.</p></div>
+        <div><h2 class="footer-heading">Explore</h2><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
+        <div><h2 class="footer-heading">Contact</h2><a href="mailto:johnnjenga9097@gmail.com">johnnjenga9097@gmail.com</a><a href="tel:+254745384430">+254 745 384 430</a></div>
       </div>
-      <p class="copyright">&copy; <span id="year">2026</span> Nexus Business Solutions (fictional business created for a web design project).</p>
+      <p class="copyright">&copy; <span class="current-year">2026</span> Nexus Business Solutions</p>
     </div>
   </footer>
-
-  <button id="backToTop" aria-label="Back to top">&uarr;</button>
+  <a class="whatsapp-float" href="https://wa.me/254745384430" aria-label="Chat with Nexus Business Solutions on WhatsApp"><svg aria-hidden="true"><use href="icons.svg#chat"></use></svg></a>
+  <button id="backToTop" aria-label="Back to top"><svg aria-hidden="true"><use href="icons.svg#arrow-up"></use></svg></button>
   <script src="script.js"></script>
 </body>
 </html>
