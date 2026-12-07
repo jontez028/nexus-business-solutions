@@ -10,7 +10,7 @@ var services = [
     description: "Business websites, portfolios, and landing pages designed to be responsive and fast.",
     what: "A clear web presence designed for the people who need to find and use your business.",
     includes: ["Business websites, portfolios, and landing pages", "Responsive layouts for phones and desktops", "Contact forms and basic search setup"],
-    audience: "Small businesses and individuals who need a professional place to explain what they offer."
+    audience: "Businesses and individuals who need a professional place to explain what they offer."
   },
   {
     id: "servers-databases",
@@ -29,10 +29,10 @@ var services = [
     icon: "pos",
     category: "systems",
     flagship: true,
-    description: "Point-of-sale systems for shops, restaurants, and small retailers.",
+    description: "Point-of-sale systems for shops, restaurants, and retailers.",
     what: "A point-of-sale setup to help record sales and keep track of everyday business activity.",
     includes: ["Sales, inventory, receipts, and reports", "Setup suited to the business workflow", "User training and follow-up support"],
-    audience: "Shops, restaurants, and small retailers that want a more organized way to record sales and stock."
+    audience: "Shops, restaurants, and retailers that want a more organized way to record sales and stock."
   },
   {
     id: "web-apps",
